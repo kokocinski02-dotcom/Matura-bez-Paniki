@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+<title id="title">Książka Matematyka od podstaw do matury 2027</title>
+<desc id="desc">Granatowo-złota książka przygotowująca do matury z matematyki, ustawiona na biurku obok zeszytu i przyborów.</desc>
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f4f1e9"/><stop offset="1" stop-color="#d9d5cc"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#a96f3f"/><stop offset=".18" stop-color="#89532f"/><stop offset="1" stop-color="#5a3827"/></linearGradient>
+ <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#12376b"/><stop offset=".48" stop-color="#071b3d"/><stop offset="1" stop-color="#031127"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".35" stop-color="#f3c45a"/><stop offset=".72" stop-color="#d99a29"/><stop offset="1" stop-color="#ffe08a"/></linearGradient>
+ <linearGradient id="pages" x2="1" y2="0"><stop stop-color="#aeb7c4"/><stop offset=".25" stop-color="#fff"/><stop offset=".85" stop-color="#e6e9ed"/><stop offset="1" stop-color="#aeb8c7"/></linearGradient>
+ <linearGradient id="spine" x2="1"><stop stop-color="#020a1a"/><stop offset=".5" stop-color="#153b6b"/><stop offset="1" stop-color="#071a38"/></linearGradient>
+ <filter id="shadow" x="-35%" y="-30%" width="180%" height="190%"><feGaussianBlur stdDeviation="30"/></filter>
+ <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="12"/></filter>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#77a6d9" stroke-opacity=".14" stroke-width="1"/></pattern>
+</defs>
+<rect width="1536" height="1024" fill="url(#wall)"/>
+<!-- softened study-room details -->
+<g opacity=".32" filter="url(#soft)" fill="#2d6846"><ellipse cx="70" cy="95" rx="190" ry="55" transform="rotate(-24 70 95)"/><ellipse cx="110" cy="210" rx="130" ry="42" transform="rotate(35 110 210)"/><ellipse cx="12" cy="305" rx="150" ry="42" transform="rotate(-14 12 305)"/></g>
+<rect y="735" width="1536" height="289" fill="url(#desk)"/>
+<g opacity=".16" stroke="#f4c18b" stroke-width="3"><path d="M0 792H1536M0 880H1536M0 964H1536"/><path d="M100 735l-55 289M510 735l-40 289M1060 735l80 289M1400 735l60 289"/></g>
+<!-- notebooks stacked on left -->
+<g transform="translate(52 515)">
+ <rect x="10" y="78" width="510" height="102" rx="10" fill="#071b3c"/><rect x="18" y="64" width="504" height="100" rx="8" fill="#153d70"/><path d="M28 80H505" stroke="#d4aa4d" stroke-width="5"/><text x="260" y="127" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="35" text-anchor="middle" font-weight="700">MATEMATYKA</text>
+ <rect x="0" y="185" width="530" height="95" rx="8" fill="#071a37"/><rect x="8" y="174" width="520" height="91" rx="7" fill="#0c2d58"/><path d="M20 190H515" stroke="#d6b25f" stroke-width="4"/><text x="265" y="230" fill="#e8eef8" font-family="Arial,sans-serif" font-size="29" text-anchor="middle">ANALIZA • GEOMETRIA</text>
+</g>
+<!-- mug -->
+<g transform="translate(80 630)">
+ <ellipse cx="88" cy="145" rx="87" ry="18" fill="#28190f" opacity=".3" filter="url(#soft)"/>
+ <path d="M25 14h132v120q-5 25-66 25t-66-25z" fill="#f7f4ed" stroke="#d8d1c7" stroke-width="5"/>
+ <path d="M155 42q65-12 57 42t-55 37" fill="none" stroke="#eee9e0" stroke-width="18"/>
+ <text x="90" y="81" font-family="Georgia,serif" font-size="26" fill="#15345d" text-anchor="middle" font-style="italic">Matura</text><text x="90" y="111" font-family="Georgia,serif" font-size="25" fill="#15345d" text-anchor="middle" font-style="italic">bez paniki</text>
+ <path d="M45 121q40 15 85-1" fill="none" stroke="#d6a53c" stroke-width="4"/>
+</g>
+<!-- main book shadow -->
+<ellipse cx="950" cy="916" rx="350" ry="58" fill="#1b110d" opacity=".55" filter="url(#shadow)"/>
+<!-- book page block -->
+<g transform="translate(610 65)">
+ <path d="M98 68 707 10l80 740-613 78z" fill="#07142d" opacity=".55" filter="url(#soft)"/>
+ <path d="M625 45 694 38 758 799 688 808z" fill="url(#pages)" stroke="#b6bdc5" stroke-width="3"/>
+ <path d="M643 64 699 58 758 785 701 793z" fill="none" stroke="#cbd1d7" stroke-width="3"/>
+ <path d="M655 76 711 70M659 95 713 89M663 114 716 108M667 133 720 127M671 152 724 146M675 171 728 165M679 190 732 184M683 209 736 203M687 228 740 222M691 247 744 241M695 266 748 260M699 285 752 279M703 304 756 298M707 323 760 317M711 342 764 336M715 361 768 355M719 380 772 374M723 399 776 393M727 418 780 412M731 437 784 431M735 456 788 450M739 475 792 469M743 494 796 488M747 513 800 507M751 532 804 526M755 551 808 545M759 570 812 564M763 589 816 583M767 608 820 602M771 627 824 621M775 646 828 640M779 665 832 659M783 684 836 678M787 703 840 697" stroke="#aab4c0" stroke-width="1.5" opacity=".65"/>
+ <!-- spine -->
+ <path d="M50 54 112 48 178 819 110 827z" fill="url(#spine)" stroke="#294d77" stroke-width="4"/>
+ <path d="M78 70 93 66 158 801 143 805z" fill="none" stroke="#c99b40" stroke-width="3" opacity=".8"/>
+ <!-- front cover -->
+ <path d="M112 48 647 0 715 758 178 819z" fill="url(#cover)" stroke="#0a2145" stroke-width="5"/>
+ <path d="M112 48 647 0 715 758 178 819z" fill="url(#grid)" opacity=".8"/>
+ <path d="M112 48 255 36 178 151 112 164z" fill="url(#gold)"/>
+ <path d="M178 819 715 758 670 818 141 877z" fill="#06152e"/>
+ <path d="M183 806 706 748" stroke="url(#gold)" stroke-width="11" fill="none"/>
+ <!-- cover details -->
+ <text x="378" y="118" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="3" fill="#f7f8fb" text-anchor="middle">MATURA BEZ PANIKI</text>
+ <path d="M233 139H552" stroke="#d9a83b" stroke-width="5"/>
+ <text x="413" y="255" font-family="Arial,sans-serif" font-size="70" font-weight="900" letter-spacing="-2" fill="#fff" text-anchor="middle">MATEMATYKA</text>
+ <text x="413" y="334" font-family="Arial,sans-serif" font-size="74" font-weight="900" letter-spacing="-2" fill="#f5bd47" text-anchor="middle">OD PODSTAW</text>
+ <path d="M207 367 616 321 628 393 220 438z" fill="url(#gold)"/>
+ <text x="421" y="397" font-family="Arial,sans-serif" font-size="42" font-weight="900" fill="#071a37" text-anchor="middle">DO MATURY 2027</text>
+ <g fill="#e9f1fb" font-family="Arial,sans-serif" font-size="23">
+  <text x="245" y="493">✓  Przejrzyste wyjaśnienia</text>
+  <text x="245" y="536">✓  Przykładowe zadania</text>
+  <text x="245" y="579">✓  Plan nauki 120 dni</text>
+ </g>
+ <g stroke="#86b9ed" stroke-width="3" fill="none" opacity=".82">
+  <path d="M250 675 350 600 440 685zM350 600V708M250 675l190 10"/>
+  <path d="M486 692h150M505 712l35-55 35 55M575 692l40-70"/>
+  <path d="M530 604c20-35 42-35 62 0s42 35 62 0" />
+ </g>
+ <g fill="#a9d1fa" font-family="Georgia,serif" font-size="36" font-style="italic">
+  <text x="276" y="645">a²+b²=c²</text><text x="514" y="755">π</text>
+ </g>
+ <!-- spine lettering -->
+ <text transform="translate(119 735) rotate(-96)" font-family="Arial,sans-serif" font-size="23" font-weight="800" fill="#f4c760" letter-spacing="1">MATEMATYKA • DO MATURY 2027</text>
+</g>
+<!-- notebook and pen foreground -->
+<g transform="translate(12 875) rotate(-5)">
+ <rect x="0" y="0" width="505" height="180" rx="10" fill="#ebe9df" stroke="#c8c3b6" stroke-width="4"/>
+ <path d="M35 10V170M0 55H505M0 95H505M0 135H505" stroke="#b7c8d8" stroke-width="2" opacity=".7"/>
+ <g fill="none" stroke="#acbaca" stroke-width="5"><circle cx="18" cy="20" r="8"/><circle cx="18" cy="55" r="8"/><circle cx="18" cy="90" r="8"/><circle cx="18" cy="125" r="8"/></g>
+</g>
+<g transform="translate(500 950) rotate(-10)"><rect width="470" height="17" rx="8" fill="#101b2c"/><rect x="12" y="3" width="350" height="5" rx="3" fill="#62758d"/><path d="M470 8 500 0 500 16z" fill="#d5d9de"/></g>
+<!-- pencils on right -->
+<g transform="translate(1322 315)">
+ <path d="M32 355 10 5q20-25 40 0L70 355z" fill="#1c2537"/><path d="M100 355 93 22q20-25 40 0L152 355z" fill="#d49d35"/><path d="M169 355 170 0q20-22 40 0L209 355z" fill="#102c54"/>
+ <path d="M10 5l20-35L50 5M93 22l20-38 20 38M170 0l19-36 21 36" fill="#e1c49a"/>
+ <rect x="0" y="340" width="220" height="75" rx="22" fill="#182842" opacity=".95"/><ellipse cx="110" cy="342" rx="110" ry="20" fill="#344b6a"/>
+</g>
+</svg>
