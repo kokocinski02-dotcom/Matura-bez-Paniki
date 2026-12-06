@@ -1,0 +1,11 @@
+# Dane lokalne i poufne
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Nie publikuj pełnego produktu ani plików źródłowych e-booka
+*.pdf
+*.docx
