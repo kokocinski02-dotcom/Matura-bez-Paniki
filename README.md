@@ -7,7 +7,7 @@ Statyczna, responsywna strona sprzedażowa publikacji **„Matematyka od podstaw
 - `index.html` — treść strony.
 - `styles.css` — style, responsywność i animacje.
 - `script.js` — menu, FAQ, animacje i obsługa przycisku zakupu.
-- `site-config.js` — cena, dane sprzedawcy i adres koszyka.
+- `site-config.js` — cena, dane sprzedawcy i skonfigurowany adres oferty Naffy.
 - `assets/` — okładka/mockup, ilustracja hero i podglądy stron PDF.
 - `netlify.toml` — konfiguracja publikacji strony na Netlify.
 - `.github/PULL_REQUEST_TEMPLATE.md` — checklista dla przyszłych zmian.
@@ -17,9 +17,9 @@ Statyczna, responsywna strona sprzedażowa publikacji **„Matematyka od podstaw
 - Cena: **39,99 zł**
 - Sprzedawca: **Hubert Kokociński**
 - Kontakt: **hkokocinski@onet.pl**
-- Płatność: wymaga wklejenia linku HTTPS do koszyka w `site-config.js`.
+- Płatność: przycisk zakupu jest skonfigurowany z adresem oferty Naffy podanym przez właściciela strony.
 
-Adres do korespondencji oraz dane rejestrowe/NIP pozostają do uzupełnienia. Przycisk zakupu nie symuluje płatności, dopóki `checkoutUrl` jest puste.
+Adres do korespondencji oraz dane rejestrowe/NIP pozostają do uzupełnienia. Przed rozpoczęciem sprzedaży należy sprawdzić w Naffy, czy cena produktu jest ustawiona na 39,99 zł, płatności są aktywne, tryb testowy jest wyłączony i pełny PDF jest przypisany do oferty.
 
 **Pełny e-book PDF nie znajduje się w publicznym repozytorium.** Plik należy wgrać do platformy sprzedażowej, która po opłaceniu zamówienia dostarczy go klientowi.
 
@@ -42,7 +42,7 @@ Po jednorazowym połączeniu repozytorium w panelu Netlify ustaw:
 - Build command: puste
 - Publish directory: `.`
 
-Każdy commit do `main` będzie wtedy uruchamiał wdrożenie. Włącz też **Deploy Previews**, aby zobaczyć podgląd pull requesta przed scaleniem.
+Po połączeniu repozytorium z Netlify każdy commit do `main` powinien uruchamiać wdrożenie. Sam zapis commitu w GitHubie nie potwierdza jeszcze, że wdrożenie Netlify zakończyło się sukcesem. Włącz też **Deploy Previews**, aby zobaczyć podgląd pull requesta przed scaleniem.
 
 ### Przyszłe zmiany z Codex
 
